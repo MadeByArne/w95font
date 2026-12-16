@@ -60,8 +60,10 @@ Bold
 
 ## Changelog
 
-2026-12-16
+2026-12-16 v1.008
 + Updated metadata
 + Updated readme.
 + Updated webfonts.
 + Added W95FA Bold.
++ Fixed some Bold character alignment.
++ Added 2 missing Bold glyphs.
