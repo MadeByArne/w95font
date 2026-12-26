@@ -61,7 +61,7 @@ Bold
 ## Changelog
 
 2026-12-16 v1.008
-+ Updated metadata
++ Updated metadata.
 + Updated readme.
 + Updated webfonts.
 + Added W95FA Bold.
